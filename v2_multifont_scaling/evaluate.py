@@ -214,8 +214,8 @@ def run_evaluation():
     VISIBLE_CORPUS, HIDDEN_CORPUS = load_datasets()
 
     try:
-        import train
-        mapper = train.AutoresearchMapper()
+        import mapper
+        mapper = mapper.AutoresearchMapper()
     except Exception as e:
         print(f"CRASH: Code failed to compile or import train.py: {e}")
         sys.exit(1)
