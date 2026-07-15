@@ -1,0 +1,746 @@
+=== SAMPLE V_001 ===
+[CATEGORY] standard_text
+[PREETI]
+e'6fg ;/sf/n] n'lDagLdf lgdf{0f ug{
+nfu]sf] e'6fgL u'Dafsf] lznfGof;sf j|mddf
+ePsf] jftf{df xjfO{ ;Dks{ lj:tf/, wfld{s
+ko{6g k|jw{g tyf g]kfnL gful/ssf] e'6fg e|d0f
+;xh agfpg] ljifodf 5nkmn ePsf] xf] .
+[UNICODE]
+भुटान सरकारले लुम्बिनीमा निर्माण गर्न
+लागेको भुटानी गुम्बाको शिलान्यासका क्रममा
+भएको वार्तामा हवाई सम्पर्क विस्तार, धार्मिक
+पर्यटन प्रवर्धन तथा नेपाली नागरिकको भुटान भ्रमण
+सहज बनाउने विषयमा छलफल भएको हो ।
+=== END ===
+
+=== SAMPLE H_001 ===
+[CATEGORY] standard_text
+[PREETI]
+g]kfnsf] :jf:Yo If]q clxn] Pp6f
+uDeL/ / ce"tk"j{ ;ª\j|md0fsfnaf6
+u'lh|/x]sf] 5 . gful/sdf cfˆgf]
+:jf:Yo / sfg'gL clwsf/k|ltsf] r]tgf
+ce"tk"j{ ¿kdf a9]sf] 5 .
+[UNICODE]
+नेपालको स्वास्थ्य क्षेत्र अहिले एउटा
+गम्भीर र अभूतपूर्व सङ्क्रमणकालबाट
+गुज्रिरहेको छ । नागरिकमा आफ्नो
+स्वास्थ्य र कानुनी अधिकारप्रतिको चेतना
+अभूतपूर्व रूपमा बढेको छ ।
+=== END ===
+
+=== SAMPLE V_002 ===
+[CATEGORY] standard_text
+[PREETI]
+jif{ !@^ cª†s %# @)*# ;fn c;f/ !$ ut] cfOtaf/ z'4 Ho]i7 z'Sn rt'b{zL g]kfn ;+jt† !!$^ t5nfYj !$ k[i7 M !@ d"No M b; ?lkofF
+[UNICODE]
+वर्ष १२६ अङ्क ५३ २०८३ साल असार १४ गते आइतबार शुद्ध ज्येष्ठ शुक्ल चतुर्दशी नेपाल संवत् ११४६ तछलाथ्व १४ पृष्ठ : १२ मूल्य : दस रुपियाँ
+=== END ===
+
+=== SAMPLE V_003 ===
+[CATEGORY] standard_text
+[PREETI]
+;dfj]zLsƒ0fsf] lbzfdf Pp6f km8†sf] 
+uf]ƒvfkqåfƒf k|sflzt
+[UNICODE]
+समावेशीकरणको दिशामा एउटा फड्को 
+गोरखापत्रद्वारा प्रकाशित
+=== END ===
+
+=== SAMPLE H_002 ===
+[CATEGORY] standard_text
+[PREETI]
+धनगढी उप–महानगƒपालिका
+[UNICODE]
+धनगढी उप–महानगरपालिका
+=== END ===
+
+=== SAMPLE H_003 ===
+[CATEGORY] standard_text
+[PREETI]
+;j]{ ejGt' ;'lvgM ;j]{ ;Gt' lg/fdofM . ;j]{ eb|fl0f kZoGt' df slZrb\ b'MvefUhgM .
+[UNICODE]
+सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः । सर्वे भद्राणि पश्यन्तु मा कश्चिद् दुःखभाग्जनः ।
+=== END ===
+
+=== SAMPLE H_004 ===
+[CATEGORY] standard_text
+[PREETI]
+cu|n]v
+[UNICODE]
+अग्रलेख
+=== END ===
+
+=== SAMPLE V_004 ===
+[CATEGORY] standard_text
+[PREETI]
+चिकित्सकको
+रक्षाकवच बिमा
+[UNICODE]
+चिकित्सकको
+रक्षाकवच बिमा
+=== END ===
+
+=== SAMPLE V_005 ===
+[CATEGORY] standard_text
+[PREETI]
+Ko'7fgsf] :ju{åf/L gu/kflnsfsf pkk|d'v
+dLg/fh /fgfdu/sf] zlgaf/ ;jf/L b'3{6gfdf
+lgwg ePsf] 5 . pxfF ;jf/ uf8L :ju{åf/L
+gu/kflnsf–@, afª\u];fndf sl/a rf/ ;o
+ld6/ tn v;]/ b'3{6gfdf k/]sf] xf] .
+lhNnf k|x/L sfof{no Ko'7fgsf k|d'v
+k|x/L gfoa pk/LIfs -l8P;kL_ g/xl/
+clwsf/Lsf cg';f/ zlgaf/ a]n'sf sl/a kf}g]
+% ah]lt/ pkk|d'vdu/n] cfkm}F rnfO/x]sf] n'=
+k| )!–))! em )))*gDa/sf] uf8L clgolGqt eO{
+[UNICODE]
+प्युठानको स्वर्गद्वारी नगरपालिकाका उपप्रमुख
+मीनराज रानामगरको शनिबार सवारी दुर्घटनामा
+निधन भएको छ । उहाँ सवार गाडी स्वर्गद्वारी
+नगरपालिका–२, बाङ्गेसालमा करिब चार सय
+मिटर तल खसेर दुर्घटनामा परेको हो ।
+जिल्ला प्रहरी कार्यालय प्युठानका प्रमुख
+प्रहरी नायब उपरीक्षक (डिएसपी) नरहरि
+अधिकारीका अनुसार शनिबार बेलुका करिब पौने
+५ बजेतिर उपप्रमुखमगरले आफैँ चलाइरहेको लु.
+प्र ०१–००१ झ ०००८नम्बरको गाडी अनियन्त्रित भई
+=== END ===
+
+=== SAMPLE H_005 ===
+[CATEGORY] standard_text
+[PREETI]
+Ko'7fgsf] :ju{åf/L gu/kflnsfsf pkk|d'v
+dLg/fh /fgfdu/sf] zlgaf/ ;jf/L b'3{6gfdf
+lgwg ePsf] 5 . pxfF ;jf/ uf8L :ju{åf/L
+gu/kflnsf–@, afª\u];fndf sl/a rf/ ;o
+ld6/ tn v;]/ b'3{6gfdf k/]sf] xf] .
+lhNnf k|x/L sfof{no Ko'7fgsf k|d'v
+k|x/L gfoa pk/LIfs -l8P;kL_ g/xl/
+clwsf/Lsf cg';f/ zlgaf/ a]n'sf sl/a kf}g]
+% ah]lt/ pkk|d'vdu/n] cfkm}F rnfO/x]sf] n'=
+k| )!–))! em )))*gDa/sf] uf8L clgolGqt eO{
+[UNICODE]
+प्युठानको स्वर्गद्वारी नगरपालिकाका उपप्रमुख
+मीनराज रानामगरको शनिबार सवारी दुर्घटनामा
+निधन भएको छ । उहाँ सवार गाडी स्वर्गद्वारी
+नगरपालिका–२, बाङ्गेसालमा करिब चार सय
+मिटर तल खसेर दुर्घटनामा परेको हो ।
+जिल्ला प्रहरी कार्यालय प्युठानका प्रमुख
+प्रहरी नायब उपरीक्षक (डिएसपी) नरहरि
+अधिकारीका अनुसार शनिबार बेलुका करिब पौने
+५ बजेतिर उपप्रमुखमगरले आफैँ चलाइरहेको लु.
+प्र ०१–००१ झ ०००८नम्बरको गाडी अनियन्त्रित भई
+=== END ===
+
+=== SAMPLE V_006 ===
+[CATEGORY] ì
+[PREETI]
+dxìjk"0f{
+[UNICODE]
+महत्त्वपूर्ण
+=== END ===
+
+=== SAMPLE H_006 ===
+[CATEGORY] ì
+[PREETI]
+pxfFsf cg';f/ dxflwj]zgaf6
+b'O{ j6f dxìjk"0f{ b:tfa]h ljwfg / ;efkltsf]
+/fhgLlts k|ltj]bg kfl/t ePsf 5g\ .
+[UNICODE]
+उहाँका अनुसार महाधिवेशनबाट
+दुई वटा महत्त्वपूर्ण दस्ताबेज विधान र सभापतिको
+राजनीतिक प्रतिवेदन पारित भएका छन् ।
+=== END ===
+
+=== SAMPLE V_007 ===
+[CATEGORY] standard_text
+[PREETI]
+dNnn] kf6L{ ;~rfngsf] k|lj|mofdf JolSts]lGb|t
+[UNICODE]
+मल्लले पार्टी सञ्चालनक प्रक्रियामा व्यक्तिकेन्द्रित
+=== END ===
+
+=== SAMPLE V_008 ===
+[CATEGORY] œ
+[PREETI]
+;'emfj lbg'eof] . pxfFn] ljb]zL nufgL leœofpg
+[UNICODE]
+सुझाव दिनुभयो । उहाँले विदेशी लगानी भितत्र्याउन
+=== END ===
+
+=== SAMPLE H_007 ===
+[CATEGORY] standard_text
+[PREETI]
+5/]/ ebf}df leœofOg]
+[UNICODE]
+छरेर भदौमा भित्र्याइने
+=== END ===
+
+=== SAMPLE V_009 ===
+[CATEGORY] Œ
+[PREETI]
+जिउज्यानको सुरक्षा र न्याय जति महŒवपूर्ण छ
+[UNICODE]
+जिउज्यानको सुरक्षा र न्याय जति महत्त्वपूर्ण छ
+=== END ===
+
+=== SAMPLE H_008 ===
+[CATEGORY] Œ
+[PREETI]
+nufpF5 . k"0f{ /St u0fgf k/LIf0f dxŒjk"0f{ 5 .
+[UNICODE]
+लगाउँछ । पूर्ण रक्त गणना परीक्षण महत्त्वपूर्ण छ ।
+=== END ===
+
+=== SAMPLE H_009 ===
+[CATEGORY] क्रि
+[PREETI]
+kf6L{ ;~rfngsf] k|lj|mofdf JolSteGbf
+k4lt / gLlt k|wfg x'g' k5{ .
+[UNICODE]
+पार्टी सञ्चालनको प्रक्रियामा व्यक्तिभन्दा
+पद्धति र नीति प्रधान हुनु पर्छ ।
+=== END ===
+
+=== SAMPLE V_010 ===
+[CATEGORY] क्र
+[PREETI]
+lghfdtL sd{rf/Ln] k"jf{g'dfgs} e/df
+kbaf6 /fhLgfdf lbg] j|md a9\b} uPsf] 5 .
+[UNICODE]
+निजामती कर्मचारीले पूर्वानुमानकै भरमा
+पदबाट राजीनामा दिने क्रम बढ्दै गएको छ ।
+=== END ===
+
+=== SAMPLE H_010 ===
+[CATEGORY] क्र
+[PREETI]
+s[lifIf]qdf x'g] xflgn] tL ls;fg /
+pgLx¿sf kl/jf/nfO{ dfq xf]Og, b]zsf] l;ª\uf]
+hg;ª\Vofsf nflu cfjZos vfB ;'/Iff /
+s[lif k|0ffnLsf] ljlzi6 rj|mdf uDeL/ c;/ kf5{ .
+[UNICODE]
+कृषिक्षेत्रमा हुने हानिले ती किसान र
+उनीहरूका परिवारलाई मात्र होइन, देशको सिङ्गो
+जनसङ्ख्याका लागि आवश्यक खाद्य सुरक्षा र
+कृषि प्रणालीको विशिष्ट चक्रमा गम्भीर असर पार्छ ।
+=== END ===
+
+=== SAMPLE V_011 ===
+[CATEGORY] ¥
+[PREETI]
+k'¥ofP/
+[UNICODE]
+पुर्‍याएर
+=== END ===
+
+=== SAMPLE V_012 ===
+[CATEGORY] ¥
+[PREETI]
+l56\6} kfSg] ePsfn]
+ls;fgn] sd ;dodf ahf/df pTkfbg k'¥ofP/
+cfDbfgL lng ;S5g\ .
+[UNICODE]
+छिट्टै पाक्ने भएकाले
+किसानले कम समयमा बजारमा उत्पादन पुर्‍याएर
+आम्दानी लिन सक्छन् ।
+=== END ===
+
+=== SAMPLE V_013 ===
+[CATEGORY] m
+[PREETI]
+o:tf afnL :yfgLo jftfj/0f cg';f/
+ljsl;t ePsf sf/0f v8]/L, clgoldt jiff{,
+/f]u tyf ls/fsf] cfj|md0f;d]t ;xg ;Sg]
+Ifdtf /fV5g\ t/ xfOla|8 afnLn] To:tf]
+k|fs[lts k|sf]k ;xg ;Sb}g .
+[UNICODE]
+यस्ता बाली स्थानीय वातावरण अनुसार
+विकसित भएका कारण खडेरी, अनियमित वर्षा,
+रोग तथा किराको आक्रमणसमेत सहन सक्ने
+क्षमता राख्छन् तर हाइब्रिड बालीले त्यस्तो
+प्राकृतिक प्रकोप सहन सक्दैन ।
+=== END ===
+
+=== SAMPLE H_011 ===
+[CATEGORY] m
+[PREETI]
+dGqL ofbjn] ;fpbL c/an] sfof{Gjog
+ug{ nfu]sf] g]kfnL >ldsx¿sf] l;k k|df0fLs/0f
+-P;lekL_ k|lj|mofnfO{ tTsfn :yug ug{ ljz]if
+cfu|x ug{'eof] .
+[UNICODE]
+मन्त्री यादवले साउदी अरबले कार्यान्वयन
+गर्न लागेको नेपाली श्रमिकहरूको सिप प्रमाणीकरण
+(एसभिपी) प्रक्रियालाई तत्काल स्थगन गर्न विशेष
+आग्रह गर्नुभयो ।
+=== END ===
+
+=== SAMPLE V_014 ===
+[CATEGORY] क्रि
+[PREETI]
+;fy} pSt k|lj|mofsf sf/0f g]kfnL
+>ldssf] le;f k|lj|mof k|efljt gxf];\ / le;f
+k|lj|mof oyfjt\ cufl8 a9fOof];\ eGg] ljifodf
+pxfFn] cg'/f]w ug{'eof] .
+[UNICODE]
+साथै उक्त प्रक्रियाका कारण नेपाली
+श्रमिकको भिसा प्रक्रिया प्रभावित नहोस् र भिसा
+प्रक्रिया यथावत् अगाडि बढाइयोस् भन्ने विषयमा
+उहाँले अनुरोध गर्नुभयो ।
+=== END ===
+
+=== SAMPLE H_012 ===
+[CATEGORY] क्रि
+[PREETI]
+g]kfnL sf+u|];n] !* jif{ k"/f ePsf gful/sn]
+dfq} kf6L{sf] lj|mofzLn ;b:otf lng ;Sg] cj;/
+/ lhDd]jf/L k|fKt ug{ ;Sg] k|:6 kf/]sf] 5. sf+u|];sf]
+s]Gb|Lo gLlt cg';Gwfg tyf k|lzIf0f k|lti7fgsf]
+afn clwsf/ pk;ldltn] clkn hf/L ub}{ l;4fGt
+/ gLltk|lt k|lta4 gful/s sf+u|];sf] lj|mofzLn
+;b:o aGg kfpg] / pd]/ !* jif{ k"/f ePsf] x'g'kg]{
+k|:6 kf/]sf] xf] .
+[UNICODE]
+नेपाली कांग्रेसले १८ वर्ष पूरा भएका नागरिकले
+मात्रै पार्टीको क्रियाशील सदस्यता लिन सक्ने अवसर
+र जिम्मेवारी प्राप्त गर्न सक्ने प्रस्ट पारेको छ। कांग्रेसको
+केन्द्रीय नीति अनुसन्धान तथा प्रशिक्षण प्रतिष्ठानको
+बाल अधिकार उपसमितिले अपिल जारी गर्दै सिद्धान्त
+र नीतिप्रति प्रतिबद्ध नागरिक कांग्रेसको क्रियाशील
+सदस्य बन्न पाउने र उमेर १८ वर्ष पूरा भएको हुनुपर्ने
+प्रस्ट पारेको हो ।
+=== END ===
+
+=== SAMPLE H_013 ===
+[CATEGORY] क्रि
+[PREETI]
+pk;ldlt ;+of]hs pdª\u nf]xgLn] clkndf
+pd]/;Fu ;DalGwt of] k|fjwfg kf6L{sf] j}wflgs
+b[li6 dfq} geP/ d'n'ssf] sfg'g / ;+ljwfgsf]
+dd{ ePsf] atfpg'ePsf] 5 .
+[UNICODE]
+उपसमिति संयोजक उमङ्ग लोहनीले अपिलमा
+उमेरसँग सम्बन्धित यो प्रावधान पार्टीको वैधानिक
+दृष्टि मात्रै नभएर मुलुकको कानुन र संविधानको
+मर्म भएको बताउनुभएको छ ।
+=== END ===
+
+=== SAMPLE H_014 ===
+[CATEGORY] क्रि
+[PREETI]
+8f= e6\6rgn] :yfgLo txn] s's'/ tyf
+cGo hgfj/sf] Joj:yfkgdf klg k|efjsf/L
+
+e"ldsf v]Ng'kg]{ atfpg'eof] .
+[UNICODE]
+डा. भट्टचनले स्थानीय तहले कुकुर तथा
+अन्य जनावरको व्यवस्थापनमा पनि प्रभावकारी
+
+भूमिका खेल्नुपर्ने बताउनुभयो ।
+=== END ===
+
+=== SAMPLE H_015 ===
+[CATEGORY] प्रक्रि
+[PREETI]
+o;k|lj|mofsf] lj:t[t sfo{tflnsf dGqfnosf
+cflwsfl/s dfWoddfkm{t ;fj{hlgs ul/;lsPsf]
+5.
+[UNICODE]
+यसप्रक्रियाको विस्तृत कार्यतालिका मन्त्रालयका
+आधिकारिक माध्यममार्फत सार्वजनिक गरिसकिएको
+छ।
+=== END ===
+
+=== SAMPLE V_015 ===
+[CATEGORY] standard_text
+[PREETI]
+n]agfgsf] x]ha'Nnfx ;d"xn] O/fgsf]
+;dy{gdf Oh/fonlj?4 /s]6 k|xf/ u/];Fu} ut
+dfr{ @ df n]agfgnfO{ klZrd Pl;ofsf] o'4df
+NofPsf] lyof] . cd]l/sf÷Oh/fonL cfj|md0fdf
+O/fgsf ;jf]{Rrg]tf cfoftf]Nnfx cnL vfd]gLsf]
+xTofsf] abnf lng O/fgn] Oh/fonnfO{ nlIft
+u/L /s]6 k|xf/ u/]sf] lyof] .
+[UNICODE]
+लेबनानको हेजबुल्लाह समूहले इरानको
+समर्थनमा इजरायलविरुद्ध रकेट प्रहार गरेसँगै गत
+मार्च २ मा लेबनानलाई पश्चिम एसियाको युद्धमा
+ल्याएको थियो । अमेरिका/इजरायली आक्रमणमा
+इरानका सर्वोच्चनेता आयातोल्लाह अली खामेनीको
+हत्याको बदला लिन इरानले इजरायललाई लक्षित
+गरी रकेट प्रहार गरेको थियो ।
+=== END ===
+
+=== SAMPLE H_016 ===
+[CATEGORY] m
+[PREETI]
+n]agfgsf] x]ha'Nnfx ;d"xn] O/fgsf]
+;dy{gdf Oh/fonlj?4 /s]6 k|xf/ u/];Fu} ut
+dfr{ @ df n]agfgnfO{ klZrd Pl;ofsf] o'4df
+NofPsf] lyof] . cd]l/sf÷Oh/fonL cfj|md0fdf
+O/fgsf ;jf]{Rrg]tf cfoftf]Nnfx cnL vfd]gLsf]
+xTofsf] abnf lng O/fgn] Oh/fonnfO{ nlIft
+u/L /s]6 k|xf/ u/]sf] lyof] .
+[UNICODE]
+लेबनानको हेजबुल्लाह समूहले इरानको
+समर्थनमा इजरायलविरुद्ध रकेट प्रहार गरेसँगै गत
+मार्च २ मा लेबनानलाई पश्चिम एसियाको युद्धमा
+ल्याएको थियो । अमेरिका/इजरायली आक्रमणमा
+इरानका सर्वोच्चनेता आयातोल्लाह अली खामेनीको
+हत्याको बदला लिन इरानले इजरायललाई लक्षित
+गरी रकेट प्रहार गरेको थियो ।
+=== END ===
+
+=== SAMPLE H_017 ===
+[CATEGORY] m
+[PREETI]
+Oh/fonL ;]gfn] x]ha'Nnfxlj?4sf]
+sf/afxLsf j|mddf blIf0fL n]agfgsf] s]xL
+efudf sAhf hdfPsf] 5 . ;Demf}tfdf Oh/fon
+[UNICODE]
+इजरायली सेनाले हेजबुल्लाहविरुद्धको
+कारबाहीका क्रममा दक्षिणी लेबनानको केही
+भागमा कब्जा जमाएको छ । सम्झौतामा इजरायल
+=== END ===
+
+=== SAMPLE H_018 ===
+[CATEGORY] m
+[PREETI]
+/ n]agfgn] åGånfO{ lg0ff{os ¿kdf cGTo ug]{,
+o;sf] cGtlg{lxt sf/0fx¿nfO{ ;Daf]wg u/L
+pgLx¿larsf] o'4nfO{ cf}krfl/s ¿kdf ;dfKt
+ug]{ k|lta4tf hgfPsf 5g\ . o;af6 :yflkt
+u/]sf] k|lj|mofn] n]agfgL Onfsfdf ;fj{ef}d
+clwsf/ k'g:yf{lkt x'g] cfzf ul/Psf] 5 .
+[UNICODE]
+र लेबनानले द्वन्द्वलाई निर्णायक रूपमा अन्त्य गर्ने,
+यसको अन्तर्निहित कारणहरूलाई सम्बोधन गरी
+उनीहरूबिचको युद्धलाई औपचारिक रूपमा समाप्त
+गर्ने प्रतिबद्धता जनाएका छन् । यसबाट स्थापित
+गरेको प्रक्रियाले लेबनानी इलाकामा सार्वभौम
+अधिकार पुनर्स्थापित हुने आशा गरिएको छ ।
+=== END ===
+
+=== SAMPLE H_019 ===
+[CATEGORY] र्‍
+[PREETI]
+;f] cj;/df zf/Ll/s, af}l4s, alx/f,
+>j0f b[li6ljxLg ;a} k|sf/sf ckfª\utf ePsf
+JolStn] ljleGg gf/f n]lvPsf Kn]sf8{;lxt
+/fgLkf]v/L kl/j|mdf ¥ofnLdf ;xeflutf hgfP .
+[UNICODE]
+सो अवसरमा शारीरिक, बौद्धिक, बहिरा,
+श्रवण दृष्टिविहीन सबै प्रकारका अपाङ्गता भएका
+व्यक्तिले विभिन्न नारा लेखिएका प्लेकार्डसहित
+रानीपोखरी परिक्रमा र्‍यालीमा सहभागिता जनाए ।
+=== END ===
+
+=== SAMPLE H_020 ===
+[CATEGORY] र्‍
+[PREETI]
+/fli6«o ;ef ;b:o kbd kl/of/n]
+>j0f b[li6ljxLgnufot cGo k"0f{ c;St
+ckfª\utf ePsf JolStsf nflu JolStut
+;xof]uL ;]jfnfO{ sfof{Gjog u/fpg P]Soa4
+eP/ ;DalGwt 7fpFdf hf]8bf/ cfjfh p7fpg]
+k|lta4tf hgfpg'eof] .
+[UNICODE]
+राष्ट्रिय सभा सदस्य पदम परियारले
+श्रवण दृष्टिविहीनलगायत अन्य पूर्ण असक्त
+अपाङ्गता भएका व्यक्तिका लागि व्यक्तिगत
+सहयोगी सेवालाई कार्यान्वयन गराउन ऐक्यबद्ध
+भएर सम्बन्धित ठाउँमा जोडदार आवाज उठाउने
+प्रतिबद्धता जनाउनुभयो ।
+=== END ===
+
+=== SAMPLE V_016 ===
+[CATEGORY] र्‍
+[PREETI]
+>j0f b[li6ljxLg cleefjs ;dfhsf
+cWoIf nfSkf g'? z]kf{ ljut nfdf] ;dob]lvPs}
+JolStdf cfFvf gb]Vg] sfg klg g;'Gg] ;d:of
+ePsf JolSt, afnaflnsfnfO{ lzIff, tflnd /
+lbjf ;]jfsf] kx'Frk'¥ofpg] cleofgdf ;+nUg /xFb}
+cfpg'ePsf] 5 .
+[UNICODE]
+श्रवण दृष्टिविहीन अभिभावक समाजका
+अध्यक्ष लाक्पा नुरु शेर्पा विगत लामो समयदेखिएकै
+व्यक्तिमा आँखा नदेख्ने कान पनि नसुन्ने समस्या
+भएका व्यक्ति, बालबालिकालाई शिक्षा, तालिम र
+दिवा सेवाको पहुँचपुर्‍याउने अभियानमा संलग्न रहँदै
+आउनुभएको छ ।
+=== END ===
+
+=== SAMPLE V_017 ===
+[CATEGORY] m
+[PREETI]
+hgk|ltlglwsf
+¿kdf pxfF :yfgLo ljsf;, k"jf{wf/ lgdf{0f
+tyf gful/ssf ;d:ofsf] ;dfwfgdf ;lj|mo
+¿kdf sfd ub}{ cfpg'ePsf] lyof] . /fgf @)&$
+;fnsf] :yfgLo tx lgjf{rgdf :ju{åf/L
+gu/kflnsf–@ df j8fWoIfdf lgjf{lrt
+x'g'ePsf] lyof] .
+[UNICODE]
+जनप्रतिनिधिका
+रूपमा उहाँ स्थानीय विकास, पूर्वाधार निर्माण
+तथा नागरिकका समस्याको समाधानमा सक्रिय
+रूपमा काम गर्दै आउनुभएको थियो । राना २०७४
+सालको स्थानीय तह निर्वाचनमा स्वर्गद्वारी
+नगरपालिका–२ मा वडाध्यक्षमा निर्वाचित
+हुनुभएको थियो ।
+=== END ===
+
+=== SAMPLE V_018 ===
+[CATEGORY] standard_text
+[PREETI]
+;/sf/n] k|b]ze/sf] ;8s ;~hfnnfO{
+Jojl:yt agfpg …k|fb]lzs ;8s oftfoft
+u'?of]hgfÚ sfof{Gjogsf nflu ;ft ca{ !) s/f]8
+?lkofF 5'6\ofPsf] 5 .
+[UNICODE]
+सरकारले प्रदेशभरको सडक सञ्जाललाई
+व्यवस्थित बनाउन ‘प्रादेशिक सडक यातायात
+गुरुयोजना’ कार्यान्वयनका लागि सात अर्ब १० करोड
+रुपियाँ छुट्याएको छ ।
+=== END ===
+
+=== SAMPLE H_021 ===
+[CATEGORY] standard_text
+[PREETI]
+;f] of]hgf cGtu{t ef}uf]lns
+;Gt'ng / ljsf;sf] cfjZostfnfO{ cfwf/ agfP/
+!* eGbf a9L /0fgLlts ;8snfO{ k|fyldstfdf
+/flvPsf] 5 .
+[UNICODE]
+सो योजना अन्तर्गत भौगोलिक
+सन्तुलन र विकासको आवश्यकतालाई आधार बनाएर
+१८ भन्दा बढी रणनीतिक सडकलाई प्राथमिकतामा
+राखिएको छ ।
+=== END ===
+
+=== SAMPLE H_022 ===
+[CATEGORY] standard_text
+[PREETI]
+dGqfnon] cfufdL cfly{s jif{df x]6f}F8f
+rj|mky lgdf{0fnfO{ k|b]z uf}/jsf cfof]hgfsf] ¿kdf
+cl3 a9fpg] 3f]if0ff u/]sf] 5 .
+[UNICODE]
+मन्त्रालयले आगामी आर्थिक वर्षमा हेटौँडा
+चक्रपथ निर्माणलाई प्रदेश गौरवका आयोजनाको रूपमा
+अघि बढाउने घोषणा गरेको छ ।
+=== END ===
+
+=== SAMPLE H_023 ===
+[CATEGORY] standard_text
+[PREETI]
+dGqfnon]k|b]ze/sf
+!# lhNnfdf ;8s tyf k'n k"jf{wf/sf nflu #)$
+j6f of]hgf :jLs[t u/]sf] 5 .
+[UNICODE]
+मन्त्रालयलेप्रदेशभरका
+१३ जिल्लामा सडक तथा पुल पूर्वाधारका लागि ३०४
+वटा योजना स्वीकृत गरेको छ ।
+=== END ===
+
+=== SAMPLE V_019 ===
+[CATEGORY] standard_text
+[PREETI]
+pxfFsf cg';f/ ^$
+j6f gofF k'n lgdf{0fsf nflu @$ s/f]8 #* nfv
+yk ul/Psf] 5 eg] ;jf/L b'3{6gf Go"gLs/0fsf
+[UNICODE]
+उहाँका अनुसार ६४
+वटा नयाँ पुल निर्माणका लागि २४ करोड ३८ लाख
+थप गरिएको छ भने सवारी दुर्घटना न्यूनीकरणका
+=== END ===
+
+=== SAMPLE V_020 ===
+[CATEGORY] त्‌
+[PREETI]
+csf{]lt/ sd
+kfj/sf] ljB't\sf sf/0f lkmN6/ d]l;g rnfpg
+;d:of x'g] u/]sf] pxfFn] u'gf;f] ug{'eof] .
+[UNICODE]
+अर्कोतिर कम
+पावरको विद्युत्‌का कारण फिल्टर मेसिन चलाउन
+समस्या हुने गरेको उहाँले गुनासो गर्नुभयो ।
+=== END ===
+
+=== SAMPLE H_024 ===
+[CATEGORY] त्‌
+[PREETI]
+ljB't\sf sf/0f ut ;ftf df]6/df @)
+xhf/ ?lkofF vr{ u/]/ dd{t ug{' k/]sf] eGb} pxfFn]
+cfly{s ¿kdf gf]S;fgL a]xf]g{' k/]sf] atfpg'eof] .
+[UNICODE]
+विद्युत्‌का कारण गत साता मोटरमा २०
+हजार रुपियाँ खर्च गरेर मर्मत गर्नु परेको भन्दै उहाँले
+आर्थिक रूपमा नोक्सानी बेहोर्नु परेको बताउनुभयो ।
+=== END ===
+
+=== SAMPLE H_025 ===
+[CATEGORY] mशुव्रबार
+[PREETI]
+o;} u/L DofUbL
+;dfrf/bftfsf cg';f/ z'j|maf/ ;fFem DofUbLsf]
+[UNICODE]
+यसै गरी म्याग्दी
+समाचारदाताका अनुसार शुक्रबार साँझ म्याग्दीको
+=== END ===
+
+=== SAMPLE V_021 ===
+[CATEGORY] nayanepal
+[PREETI]
+cGtlj|{mofnfO{
+[UNICODE]
+अन्तर्क्रियालाई
+=== END ===
+
+=== SAMPLE V_022 ===
+[CATEGORY] nayanepal
+[PREETI]
+k9Þfpm,
+[UNICODE]
+पढ़ाऊ
+=== END ===
+
+=== SAMPLE H_026 ===
+[CATEGORY] nayanepal
+[PREETI]
+k9Þfpm,
+[UNICODE]
+पढ़ाऊ
+=== END ===
+
+=== SAMPLE V_023 ===
+[CATEGORY] HimalayaboldGopa
+[PREETI]
+;"rgf„
+[UNICODE]
+सूचना।
+=== END ===
+
+=== SAMPLE H_027 ===
+[CATEGORY] HimalayaboldGopa
+[PREETI]
+ljjƒ0f„
+[UNICODE]
+विवरण।
+=== END ===
+
+=== SAMPLE V_024 ===
+[CATEGORY] nayanepal
+[PREETI]
+5„
+[UNICODE]
+छ।
+=== END ===
+
+=== SAMPLE H_028 ===
+[CATEGORY] nayanepal
+[PREETI]
+g]kfn„
+[UNICODE]
+नेपाल।
+=== END ===
+
+=== SAMPLE V_025 ===
+[CATEGORY] nayanepal
+[PREETI]
+‚yfgaf6
+[UNICODE]
+स्थानबाट
+=== END ===
+
+=== SAMPLE H_029 ===
+[CATEGORY] nayanepal
+[PREETI]
+Joj‚yf
+[UNICODE]
+व्यवस्था
+=== END ===
+
+=== SAMPLE V_026 ===
+[CATEGORY] HimalayaboldGopa
+[PREETI]
+‚jf‚Yo
+[UNICODE]
+स्वास्थ्य
+=== END ===
+
+=== SAMPLE V_027 ===
+[CATEGORY] Ganess
+[PREETI]
+c‚ktfn
+[UNICODE]
+अस्पताल
+=== END ===
+
+=== SAMPLE H_030 ===
+[CATEGORY] HimalayaboldGopa
+[PREETI]
+‚jLs[t
+[UNICODE]
+स्वीकृत
+=== END ===
+
+=== SAMPLE H_031 ===
+[CATEGORY] nayanepal
+[PREETI]
+)(÷)*!÷)*@„
+[UNICODE]
+०९/०८१/०८२।
+=== END ===
+
+=== SAMPLE V_028 ===
+[CATEGORY] halanta
+[PREETI]
+6\o
+[UNICODE]
+ट्‌य
+=== END ===
+
+=== SAMPLE V_029 ===
+[CATEGORY] halanta
+[PREETI]
+5\o
+[UNICODE]
+छ्‌य
+=== END ===
+
+=== SAMPLE V_030 ===
+[CATEGORY] halanta
+[PREETI]
+s\o
+[UNICODE]
+क्‌य
+=== END ===
+
+=== SAMPLE V_031 ===
+[CATEGORY] halanta
+[PREETI]
+s\d
+[UNICODE]
+क्‌म
+=== END ===
+
+=== SAMPLE H_032 ===
+[CATEGORY] halanta
+[PREETI]
+s\6
+[UNICODE]
+क्‌ट
+=== END ===
+
+=== SAMPLE H_033 ===
+[CATEGORY] halanta
+[PREETI]
+u\w
+[UNICODE]
+ग्‌ध
+=== END ===
+

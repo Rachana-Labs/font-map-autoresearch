@@ -1,0 +1,31 @@
+Nepali Text QC Report
+Source file: converted.txt
+Grouped word roots flagged: 5231
+Distinct surface forms: 5822
+Total occurrences: 15962
+============================================================
+
+'पुर्‍याएर'  [MIXED_SCRIPT]  (lines 372, 3363, 6554, 7012)  -> mixed with: '‍'(U+200D)
+'पुर्‍याए...'  [MIXED_SCRIPT]  (2 forms)
+    - 'पुर्‍याएको'  (lines 630, 1424, 1704)  -> mixed with: '‍'(U+200D)
+    - 'पुर्‍याएका'  (line 1338)  -> mixed with: '‍'(U+200D)
+
+'र्‍यालीमा'  [MIXED_SCRIPT]  (line 837)  -> mixed with: '‍'(U+200D)
+'पुर्‍याउन'  [MIXED_SCRIPT]  (line 958)  -> mixed with: '‍'(U+200D)
+'mबिव्री...'  [MIXED_SCRIPT]  (4 forms)
+    - 'mबिव्रीमा'  (line 1302)  -> mixed with: 'm'(U+006D)
+    - 'mबिव्री'  (lines 1365, 1487, 3369, 3376, 3388, 4680, 5532, 5541)  -> mixed with: 'm'(U+006D)
+    - 'mबिव्रीबाट'  (lines 1492, 1493)  -> mixed with: 'm'(U+006D)
+    - 'mबिव्रीका'  (lines 3384, 4713)  -> mixed with: 'm'(U+006D)
+
+'mसङ्व्रमण'  [MIXED_SCRIPT]  (lines 1422, 1995, 2000, 2025, 2119)  -> mixed with: 'm'(U+006D)
+'mसव्रिय'  [MIXED_SCRIPT]  (lines 1516, 1737, 1938, 1953, 4166, 4623, 4637, 6311, 6769)  -> mixed with: 'm'(U+006D)
+'mस्व्रिन...'  [MIXED_SCRIPT]  (2 forms)
+    - 'mस्व्रिनमा'  (line 1602)  -> mixed with: 'm'(U+006D)
+    - 'mस्व्रिन'  (line 1616)  -> mixed with: 'm'(U+006D)
+
+'mसङ्व्रमणकालबाट'  [MIXED_SCRIPT]  (lines 1700, 6177, 6635)  -> mixed with: 'm'(U+006D)
+'mसव्रियता...'  [MIXED_SCRIPT]  (2 forms)
+    - 'mसव्रियता'  (lines 1702, 1734)  -> mixed with: 'm'(U+006D)
+    - 'mसव्रियताका'  (line 5315)  -> mixed with: 'm'(U+006D)
+
